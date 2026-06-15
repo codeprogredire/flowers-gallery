@@ -1,0 +1,48 @@
+.container{
+    display:flex;
+    height:100%;
+    justify-content:space-around;
+}
+
+.card{
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+    height:50%;
+    width:250px;
+    margin:10px;
+}
+
+img{
+    height:200px;
+    width:100%;
+}
+
+.content{
+    display:flex;
+    justify-content:center;
+    align-content:center;
+    flex-direction:column;
+}
+
+h3{
+    color:orange;
+}
+
+h3,p{
+    text-align:center;
+}
+
+button{
+    margin:15px;
+    background-color:gray;
+    color:white;
+    border:1px solid gray;
+    border-radius:5px;
+    height:50px;
+
+}
+
+h1{
+    font-style:italic;
+    color:purple;
+}
+
